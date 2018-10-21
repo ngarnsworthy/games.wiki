@@ -1,1 +1,1 @@
-If you need help leav a comment
+If you need help leav a comment/issue
